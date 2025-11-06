@@ -1,0 +1,5 @@
+Computer Name: Jans_SwiftGo14
+Date of Test: 2025-11-06 16:03:45
+Bubble Sort Time: 6.352572 seconds
+Quick Sort Time: 0.018498 seconds
+
